@@ -20,7 +20,7 @@ Download these files from the [latest release](../../releases/latest):
 Copy the three files to the same folder on the server, then check the package:
 
 ```bash
-sha256sum -c smsmanager-release-v1.9.72.tar.gz.sha256
+sha256sum -c smsmanager-release-v1.9.73.tar.gz.sha256
 chmod +x install.sh
 ```
 
@@ -28,7 +28,7 @@ chmod +x install.sh
 
 ```bash
 sudo ./install.sh \
-  --archive ./smsmanager-release-v1.9.72.tar.gz \
+  --archive ./smsmanager-release-v1.9.73.tar.gz \
   --domain <your-domain> \
   --admin-email <your-email> \
   --connection-string "Host=localhost;Port=5432;Database=SMSManager;Username=smsmanager_app;Password=<strong-password>"
@@ -50,7 +50,7 @@ The installer asks for the Platform Admin account and SMTP details.
 3. Run the installer with the domain already in use. Leave out `--connection-string` and `--jwt-key` so the existing settings are kept.
 
    ```bash
-   sudo ./install.sh --archive ./smsmanager-release-v1.9.72.tar.gz --domain <your-domain>
+   sudo ./install.sh --archive ./smsmanager-release-v1.9.73.tar.gz --domain <your-domain>
    ```
 
 **When upgrading from an older version, check first:**
